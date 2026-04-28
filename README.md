@@ -14,7 +14,9 @@ Genely analyzes patient-specific genetic variants associated with drug metabolis
 # Leadership Team
 
 CEO: Kaylynn Bromfield
+
 CFO: Carson Hinson
+
 CTO: Mansoor Mohamed Ali  
 
 # Genely Workflow: 
